@@ -1,1 +1,1 @@
-See the [tutorial and reference](http://dmaccarthy.github.io/scropr/) which are now under construction.
+See the [tutorial and reference](http://dmaccarthy.github.io/sc8pr/) which are now under construction.
